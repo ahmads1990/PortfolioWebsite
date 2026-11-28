@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T16:24:00+02:00",
+  "title": "Design System: Ahmad Khaled Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "electric-berry": {
+        "role": "primary",
+        "displayName": "Electric Berry",
+        "canonical": "#ff7ad1",
+        "tonalRamp": ["#24081a", "#4a1236", "#7a1f59", "#b03282", "#e654b0", "#ff7ad1", "#ffa8e2", "#ffe0f5"]
+      },
+      "electric-berry-hover": {
+        "role": "primary",
+        "displayName": "Electric Berry Hover",
+        "canonical": "#ff9ee0",
+        "tonalRamp": ["#290b1f", "#541840", "#872867", "#bd4292", "#ed6cc0", "#ff9ee0", "#ffc2ec", "#ffe8f8"]
+      },
+      "deep-plum": {
+        "role": "primary",
+        "displayName": "Deep Plum",
+        "canonical": "#850056",
+        "tonalRamp": ["#240017", "#47002e", "#660042", "#850056", "#a81974", "#cc479b", "#e88ac5", "#fae0f0"]
+      },
+      "deep-plum-hover": {
+        "role": "primary",
+        "displayName": "Deep Plum Hover",
+        "canonical": "#9f0067",
+        "tonalRamp": ["#29001a", "#520035", "#78004e", "#9f0067", "#bf2487", "#db54aa", "#f094cf", "#fce3f3"]
+      },
+      "void-ink": {
+        "role": "neutral",
+        "displayName": "Void Ink",
+        "canonical": "#09080c",
+        "tonalRamp": ["#09080c", "#16141d", "#262333", "#3d384f", "#5b5573", "#837c9c", "#b5afc9", "#e8e5f2"]
+      },
+      "obsidian-surface": {
+        "role": "neutral",
+        "displayName": "Obsidian Surface",
+        "canonical": "#131118",
+        "tonalRamp": ["#131118", "#211d29", "#342f40", "#4d465e", "#6e6682", "#948ca8", "#c2bcd4", "#edeaf5"]
+      },
+      "obsidian-elevated": {
+        "role": "neutral",
+        "displayName": "Obsidian Elevated",
+        "canonical": "#1c1824",
+        "tonalRamp": ["#14111a", "#1c1824", "#2e283b", "#463e59", "#655b7d", "#8c82a6", "#bcb4d1", "#ece8f5"]
+      },
+      "porcelain-tint": {
+        "role": "neutral",
+        "displayName": "Porcelain Tint",
+        "canonical": "#faf8fb",
+        "tonalRamp": ["#262029", "#423947", "#635769", "#877a8f", "#ada2b5", "#cfc7d6", "#e8e3ed", "#faf8fb"]
+      },
+      "frost-white": {
+        "role": "neutral",
+        "displayName": "Frost White",
+        "canonical": "#f8fafc",
+        "tonalRamp": ["#141a21", "#26313d", "#3d4d5e", "#5a6e85", "#7e93ab", "#a8bad0", "#d4e0ed", "#f8fafc"]
+      },
+      "muted-slate": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "#94a3b8",
+        "tonalRamp": ["#171e26", "#293442", "#405066", "#5c708a", "#7a8fa8", "#94a3b8", "#c2ccd9", "#e9edf2"]
+      },
+      "berry-ink": {
+        "role": "neutral",
+        "displayName": "Berry Ink",
+        "canonical": "#12070d",
+        "tonalRamp": ["#12070d", "#29121e", "#452134", "#66364f", "#8a5270", "#b07996", "#d4abbf", "#f5e6ee"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero headline only with balanced wrapping." },
+      "headline": { "displayName": "Headline", "purpose": "Primary section headings." },
+      "title": { "displayName": "Title", "purpose": "Case study and card headings." },
+      "body": { "displayName": "Body", "purpose": "Paragraphs and summaries constrained to 54-65ch." },
+      "label": { "displayName": "Label / Mono", "purpose": "Stack tags, uppercase project badges, and brand monogram." }
+    },
+    "shadows": [
+      { "name": "card-shadow-dark", "value": "0 4px 20px -2px rgba(0, 0, 0, 0.6), 0 2px 6px -1px rgba(0, 0, 0, 0.4)", "purpose": "Ambient card grounding in dark mode." },
+      { "name": "card-shadow-hover-dark", "value": "0 12px 30px -4px rgba(0, 0, 0, 0.8), 0 4px 10px -2px rgba(0, 0, 0, 0.5)", "purpose": "Hover elevation lift on interactive cards in dark mode." },
+      { "name": "card-shadow-light", "value": "0 4px 20px -2px rgba(18, 7, 13, 0.06), 0 2px 6px -1px rgba(18, 7, 13, 0.04)", "purpose": "Ambient card grounding in light mode." },
+      { "name": "card-shadow-hover-light", "value": "0 12px 28px -4px rgba(18, 7, 13, 0.12), 0 4px 8px -2px rgba(18, 7, 13, 0.06)", "purpose": "Hover elevation lift on interactive cards in light mode." }
+    ],
+    "motion": [
+      { "name": "ease-out-expo", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Default easing for 0.2s UI state transitions and 0.45s carousel track slides." }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "960px" },
+      { "name": "mobile", "value": "768px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-contrast berry CTA button for primary navigation and form submission.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\"><span>View Projects</span><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M4.5 4.5L11.5 11.5M11.5 11.5V5.5M11.5 11.5H5.5\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 12px 24px; font-family: var(--font-sans, Outfit, sans-serif); font-size: 0.9375rem; font-weight: 700; border-radius: var(--radius-sm, 6px); border: 1px solid transparent; background: var(--accent-primary, #ff7ad1); color: var(--accent-on-primary, #12070d); cursor: pointer; transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover { background: var(--accent-primary-hover, #ff9ee0); transform: translateY(-2px); } .ds-btn-primary:active { transform: translateY(0); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent-primary, #ff7ad1); outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Bordered neutral action button for repository links and secondary CTAs.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\">Get in Touch</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 12px 24px; font-family: var(--font-sans, Outfit, sans-serif); font-size: 0.9375rem; font-weight: 600; border-radius: var(--radius-sm, 6px); background: var(--bg-surface, #131118); color: var(--text-primary, #f8fafc); border: 1px solid var(--border-strong, rgba(255,255,255,0.18)); cursor: pointer; transition: color 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-secondary:hover { border-color: var(--border-accent, rgba(255,122,209,0.35)); background: var(--accent-subtle, rgba(255,122,209,0.12)); color: var(--accent-primary, #ff7ad1); transform: translateY(-2px); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--accent-primary, #ff7ad1); outline-offset: 3px; }"
+    },
+    {
+      "name": "Tech Stack Tag",
+      "kind": "chip",
+      "refersTo": "chip-tech",
+      "description": "Monospace technology pill used inside competence cards.",
+      "html": "<span class=\"ds-tech-tag\">.NET 10 / 8</span>",
+      "css": ".ds-tech-tag { display: inline-block; font-family: var(--font-mono, 'IBM Plex Mono', monospace); font-size: 0.8125rem; padding: 5px 12px; border-radius: var(--radius-sm, 6px); background: var(--tag-bg, rgba(255,255,255,0.06)); color: var(--tag-text, #e2e8f0); border: 1px solid var(--border-subtle, rgba(255,255,255,0.09)); transition: color 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-tech-tag:hover { border-color: var(--border-accent, rgba(255,122,209,0.35)); color: var(--accent-primary, #ff7ad1); }"
+    },
+    {
+      "name": "Surface Card",
+      "kind": "card",
+      "refersTo": "card-surface",
+      "description": "Bordered neutral container with subtle lift on hover for skills and services.",
+      "html": "<div class=\"ds-card\"><h3 class=\"ds-card-title\">Backend Engineering</h3><p class=\"ds-card-desc\">Clean Architecture and Modular Monoliths built for throughput and maintainability.</p></div>",
+      "css": ".ds-card { background: var(--bg-surface, #131118); border: 1px solid var(--border-subtle, rgba(255,255,255,0.09)); border-radius: var(--radius-md, 10px); padding: 28px; box-shadow: var(--card-shadow, 0 4px 20px -2px rgba(0,0,0,0.6)); transition: border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-card:hover { border-color: var(--border-accent, rgba(255,122,209,0.35)); transform: translateY(-3px); box-shadow: var(--card-shadow-hover, 0 12px 30px -4px rgba(0,0,0,0.8)); } .ds-card-title { font-family: var(--font-sans, Outfit, sans-serif); font-size: 1.25rem; font-weight: 700; color: var(--text-primary, #f8fafc); margin: 0 0 8px; } .ds-card-desc { font-family: var(--font-sans, Outfit, sans-serif); font-size: 0.9375rem; color: var(--text-muted, #94a3b8); margin: 0; line-height: 1.5; }"
+    },
+    {
+      "name": "Form Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Elevated contact form text input with berry focus border and forced-colors outline.",
+      "html": "<input type=\"email\" class=\"ds-input\" placeholder=\"your@email.com\" aria-label=\"Email Address\" />",
+      "css": ".ds-input { width: 100%; padding: 11px 15px; background: var(--bg-surface-elevated, #1c1824); border: 1px solid var(--border-subtle, rgba(255,255,255,0.09)); border-radius: var(--radius-sm, 6px); color: var(--text-primary, #f8fafc); caret-color: var(--accent-primary, #ff7ad1); font-family: var(--font-sans, Outfit, sans-serif); font-size: 0.9375rem; transition: border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-input::placeholder { color: var(--text-muted, #94a3b8); opacity: 0.8; } .ds-input:focus { outline: 2px solid transparent; border-color: var(--accent-primary, #ff7ad1); box-shadow: 0 0 0 3px var(--accent-subtle, rgba(255,122,209,0.12)); }"
+    },
+    {
+      "name": "Sticky Header Navigation",
+      "kind": "nav",
+      "refersTo": "icon-control",
+      "description": "Opaque 68px navigation bar with monospace AK brand badge and 44x44px icon controls.",
+      "html": "<header class=\"ds-nav\"><div class=\"ds-brand\"><span class=\"ds-badge\">AK</span><span>Ahmad Khaled</span></div><nav class=\"ds-links\"><a href=\"#projects\">Projects</a><a href=\"#skills\">Stack</a><a href=\"#contact\">Contact</a></nav></header>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; height: 68px; padding: 0 24px; background: var(--bg-base, #09080c); border-bottom: 1px solid var(--border-subtle, rgba(255,255,255,0.09)); font-family: var(--font-sans, Outfit, sans-serif); } .ds-brand { display: flex; align-items: center; gap: 12px; font-weight: 700; color: var(--text-primary, #f8fafc); } .ds-badge { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: var(--radius-sm, 6px); background: var(--accent-subtle, rgba(255,122,209,0.12)); color: var(--accent-primary, #ff7ad1); border: 1px solid var(--border-accent, rgba(255,122,209,0.35)); font-family: var(--font-mono, 'IBM Plex Mono', monospace); font-size: 0.875rem; font-weight: 700; } .ds-links { display: flex; gap: 28px; } .ds-links a { font-size: 0.9375rem; font-weight: 500; color: var(--text-muted, #94a3b8); text-decoration: none; transition: color 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-links a:hover, .ds-links a:focus-visible { color: var(--text-primary, #f8fafc); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Workbench",
+    "overview": "This design system frames engineering work the way a well-kept workbench frames tools: calm neutral surfaces, crisp hairline boundaries, and a single unmistakable berry accent reserved for decisions and focal points. Dark mode is the default canvas, with a full light-mode counterpart that preserves identical hierarchy and WCAG AA contrast.\n\nDensity stays purposeful and scannable so clients and hiring managers can evaluate architecture, test counts, and live links in under thirty seconds. Decorative noise—glassmorphism, colored glow halos, and gratuitous animation—is explicitly rejected in favor of flat solid surfaces, restrained elevation, and sharp typography.",
+    "keyCharacteristics": [
+      "Dark-first obsidian ground paired with a clean porcelain light theme and automatic OS color-scheme fallback.",
+      "Signature berry accent used sparingly for primary actions, active states, and technical badges.",
+      "Geometric sans display and body copy paired with monospace strictly for technical metadata and stack tags.",
+      "Crisp 1px borders at rest with subtle neutral shadow lift on interactive hover—zero glassmorphism."
+    ],
+    "rules": [
+      { "name": "The One Accent Rule", "body": "Berry (Electric Berry in dark, Deep Plum in light) is the only chromatic hue in the system. Reserve it for primary actions, active states, focus rings, and small icon accents—never flood whole sections with it.", "section": "colors" },
+      { "name": "The Solid Surface Rule", "body": "Never use translucent blur or glassmorphism on headers or cards; every surface sits on an opaque neutral token separated by a 1px hairline border.", "section": "colors" },
+      { "name": "The Numeric Alignment Rule", "body": "Apply tabular numerals (font-variant-numeric: tabular-nums) to all metrics, counts, and years (e.g., 337, 260+, 2026) so numbers align cleanly and read as data.", "section": "typography" },
+      { "name": "The Neutral Shadow Rule", "body": "Shadows are strictly neutral dark tints—never tinted with the berry accent color.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep all icon buttons and carousel indicators at >= 44x44px touch targets, even when the visible glyph or bar is smaller.",
+      "Do use scoped CSS transitions (color, background-color, border-color, transform, box-shadow) and disable only spatial motion under prefers-reduced-motion: reduce.",
+      "Do preconnect Google Fonts in <head> and ship compressed WebP imagery with explicit width and height attributes.",
+      "Do preserve tabular-nums on counts/metrics and aria-hidden=\"true\" on decorative icons."
+    ],
+    "donts": [
+      "Don't add backdrop-filter glassmorphism to headers, cards, or drawers.",
+      "Don't use colored glow shadows (box-shadow with berry/magenta hue) on cards or buttons.",
+      "Don't use transition: all or a blanket 0.01ms prefers-reduced-motion reset that strips color feedback.",
+      "Don't use minmax(300px, 1fr) without min(..., 100%) wrapping on narrow mobile grids."
+    ]
+  }
+}

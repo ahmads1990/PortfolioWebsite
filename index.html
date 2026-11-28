@@ -1,297 +1,619 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="stylesheet" href="styles.css" />
-        <link
-            rel="stylesheet"
-            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-        />
-        <title>Ahmad Khaled Portfolio</title>
-    </head>
-    <body>
-        <div style="overflow-x: hidden">
-            <script defer type="module" src="scripts.js"></script>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahmad Khaled — Fullstack .NET + React Engineer</title>
+    <meta name="description" content="Fullstack .NET & React Engineer building web applications, REST APIs, and scalable backends." />
+    
+    <!-- Early Theme Init (prevents light-mode flash) -->
+    <script>
+        (function () {
+            const saved = localStorage.getItem('ak_theme') ||
+                (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+            document.documentElement.setAttribute('data-theme', saved);
+        })();
+    </script>
 
-            <!-- Nav bar -->
-            <header>
-                <!-- Left section logo -->
-                <a href="#" class="nav-logo">
-                    <img src="Assets/Banners/A K.svg" alt="" />
-                    <span class="nav-logo-name">Ahmad Khaled</span>
-                </a>
+    <!-- Design & Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="icon" type="image/svg+xml" href="Assets/Banners/A K.svg" />
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
 
-                <!-- Toggle button for mobile view -->
-                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-                    <i class="bi bi-list"></i>
+    <!-- Header Navigation -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="#" class="brand-logo">
+                <span class="brand-badge">AK</span>
+                <span>Ahmad Khaled</span>
+            </a>
+
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#skills" class="nav-link">Stack</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button type="button" class="theme-btn" id="themeToggle" aria-label="Switch to light theme" aria-pressed="false">
+                    <i class="bi bi-sun" id="themeIcon" aria-hidden="true"></i>
                 </button>
+                <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+                    <i class="bi bi-list" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
 
-                <!-- Middle section links -->
-                <nav id="navLinks">
-                    <a href="#" id="navMain">Home</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#services">Services</a>
-                    <a href="#projects">Projects</a>
-                </nav>
-                <!-- Right section options -->
-                <!-- <button class="hero-button" id="nav-link-contact" onclick="location.href='#contact'">Let's Talk</button> -->
-                <div class="nav-options">
-                    <!-- Language selector -->
-                    <!-- <button class="lang-translator"><i class="bi bi-translate"></i></button> -->
-
-                    <!-- Theme selector -->
-                    <div class="theme-toggler" data-theme-toggle aria-label="Change to light theme">
-                        <div class="theme-toggler-circle">
-                            <i id="light-icon" class="bi bi-brightness-high-fill" alt="sun"></i>
-                            <i id="dark-icon" class="bi bi-moon-stars-fill" alt="moon"></i>
-                        </div>
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="section hero-section" id="about">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Fullstack <span class="accent-text">.NET + React</span> Engineer.
+                    </h1>
+                    <p class="hero-lead">
+                        I'm Ahmad Khaled, a software engineer living in Giza, Egypt. Video game enthusiast with a passion for rally racing, building end-to-end web systems with modular .NET backends and modern React interfaces.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <i class="bi bi-arrow-down-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get in Touch</span>
+                        </a>
+                    </div>
+                    <div class="social-pills">
+                        <a href="https://github.com/ahmads1990" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub">
+                            <i class="bi bi-github" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/ahmad-khaled-9ab32114a/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn">
+                            <i class="bi bi-linkedin" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://leetcode.com/ahmadKhaled20/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LeetCode">
+                            <i class="bi bi-code-slash" aria-hidden="true"></i>
+                        </a>
+                        <a href="mailto:contact@ahmadkhaled.online" class="social-pill" aria-label="Email">
+                            <i class="bi bi-envelope" aria-hidden="true"></i>
+                        </a>
                     </div>
                 </div>
-            </header>
-            <!-- End Nav bar -->
 
-            <!-- Hero -->
-            <section class="hero" id="hero">
-                <div class="hero-child hero-info">
-                    <h2>
-                        Hi,I'm
-                        <span class="hero-name">Ahmad Khaled</span>
-                        <span class="hero-title">Software Developer</span>
-                    </h2>
-                    <h3>
-                        Video game enthusiast with a love for rally races, living in Giza, Egypt. I enjoy creating
-                        products that make an impact.
-                    </h3>
-                    <div class="hero-buttons">
-                        <button class="hero-button" onclick="redirectToGoogleDrive()">Get CV</button>
-                        <button class="hero-button" id="secondary-button" onclick="location.href='#contact'">
-                            Contact
+                <!-- Clean Right Hero Illustration Banner -->
+                <div class="hero-image-box">
+                    <img src="Assets/Banners/Code typing-bro.svg" alt="Software Engineering Illustration" width="480" height="400" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section (Carousel) -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <h2 class="section-title">Featured Projects</h2>
+                        <p class="section-subtitle">
+                            Real web apps I've built — from online stores and exam platforms to audio streaming backends.
+                        </p>
+                    </div>
+                    <div class="carousel-controls">
+                        <button type="button" class="carousel-btn" id="prevBtn" aria-label="Previous Project">
+                            <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                        </button>
+                        <button type="button" class="carousel-btn" id="nextBtn" aria-label="Next Project">
+                            <i class="bi bi-arrow-right" aria-hidden="true"></i>
                         </button>
                     </div>
-                    <div class="social-icons">
-                        <a href="https://github.com/ahmads1990"
-                            ><img src="Assets/Social Links/github-original.svg" alt="github"
-                        /></a>
-                        <a href="https://www.linkedin.com/in/ahmad-khaled-9ab32114a/">
-                            <img src="Assets/Social Links/linkedin-original.svg" alt="linkedin"
-                        /></a>
-                        <a href="https://leetcode.com/ahmadKhaled20/">
-                            <img src="Assets/Social Links/leet.png" alt="leetCode" />
-                        </a>
-                    </div>
                 </div>
-                <div class="hero-child hero-banner">
-                    <img src="Assets/Banners/Code typing-bro.svg" alt="" />
-                </div>
-            </section>
 
-            <!-- skills -->
-            <section class="skills" id="skills">
-                <h2 class="title">Skills</h2>
-                <div class="row">
-                    <img src="Assets/Skills/html5-plain-wordmark.svg" alt="html icon" />
-                    <img src="Assets/Skills/css3-plain-wordmark.svg" alt="" />
-                    <img src="Assets/Skills/javascript-original.svg" alt="" />
-                    <img src="Assets/Skills/react-original-wordmark.svg" alt="" />
-                    <img src="Assets/Skills/bootstrap-original.svg" alt="" />
-                </div>
-                <div class="row">
-                    <img src="Assets/Skills/csharp-plain.svg" alt="" />
-                    <img src="Assets/Skills/dotnetcore-original.svg" alt="" />
-                    <img src="Assets/Skills/sql-server.png" alt="" />
-                    <img src="Assets/Skills/git-original-wordmark.svg" alt="" />
-                    <img src="Assets/Skills/python-original.svg" alt="" />
-                </div>
-            </section>
+                <!-- Carousel Viewport -->
+                <div class="carousel-wrapper" role="region" aria-roledescription="carousel" aria-label="Featured Projects">
+                    <div class="carousel-track" id="carouselTrack">
 
-            <!-- services -->
-            <section class="cards" id="services">
-                <h2 class="title" id="services-title">Services</h2>
-                <div class="content">
-                    <div class="card">
-                        <div class="icon">
-                            <img src="Assets/Services/custom.png" alt="" />
+                        <!-- Slide 1: Oyatsu E-Commerce -->
+                        <div class="carousel-slide" aria-hidden="false">
+                            <div class="case-study-card">
+                                <div class="case-study-media">
+                                    <img src="Assets/Projects/oyatsu-preview.webp" alt="Oyatsu Japanese Snacks Online Store" width="1280" height="800" loading="eager" />
+                                </div>
+                                <div class="case-study-content">
+                                    <span class="project-tag-badge">ASP.NET Core 8 MVC · Bilingual Store</span>
+                                    <h3 class="project-title">Oyatsu (おやつ) — Japanese Snacks Store</h3>
+                                    <p class="project-summary">
+                                        An online store for discovering Japanese snacks, built with .NET 8 and a clean bento-style layout. Supports both English and Arabic with automatic right-to-left switching and a full admin panel.
+                                    </p>
+                                    <ul class="project-highlights">
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i> <span>Full English &amp; Arabic support (<span class="tabular-num">260+</span> translated labels) with smooth RTL layout switching.</span></li>
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i> <span>Custom bento-box layout built for easy product browsing, dietary tags, and allergen notes.</span></li>
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i> <span>Shopping cart, search and category filters, plus an admin dashboard for managing products.</span></li>
+                                    </ul>
+                                    <div class="project-actions">
+                                        <a href="https://github.com/ahmads1990/E-CommerceWebApp" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                            <i class="bi bi-github" aria-hidden="true"></i>
+                                            <span>GitHub Repo</span>
+                                        </a>
+                                        <a href="https://ecommercemvc.runasp.net/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                            <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                                            <span>Live Storefront</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
-                        <div class="info">
-                            <h3>App Development</h3>
-                            <p></p>
+
+                        <!-- Slide 2: ExamSys -->
+                        <div class="carousel-slide" aria-hidden="true" inert>
+                            <div class="case-study-card">
+                                <div class="case-study-media">
+                                    <img src="Assets/Projects/examsys-preview.webp" alt="ExamSys Online Exam Dashboard" width="1280" height="800" loading="lazy" />
+                                </div>
+                                <div class="case-study-content">
+                                    <span class="project-tag-badge">Fullstack App · .NET 8 Web API + React</span>
+                                    <h3 class="project-title">ExamSys — Online Exam Platform</h3>
+                                    <p class="project-summary">
+                                        A complete online exam platform where instructors create question banks and exams, students take timed tests, and results are graded automatically with clear score reports.
+                                    </p>
+                                    <ul class="project-highlights">
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i> <span>Instructor dashboard for building exams, managing questions, and reviewing submissions.</span></li>
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i> <span>Timed student exam experience with automatic submission when time runs out.</span></li>
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i> <span>Separate secure logins and dashboards for Admins, Instructors, and Students.</span></li>
+                                    </ul>
+                                    <div class="project-actions">
+                                        <a href="https://github.com/ahmads1990/ExaminationSystemReact" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                            <i class="bi bi-github" aria-hidden="true"></i>
+                                            <span>Frontend Repo</span>
+                                        </a>
+                                        <a href="https://github.com/ahmads1990/ExaminationSystemWebAPI" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                            <i class="bi bi-github" aria-hidden="true"></i>
+                                            <span>API Repo</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3: SoundWave -->
+                        <div class="carousel-slide" aria-hidden="true" inert>
+                            <div class="case-study-card">
+                                <div class="case-study-media">
+                                    <img src="Assets/Projects/soundwave-schema.webp" alt="SoundWave Architecture and Database Schema" width="1280" height="800" loading="lazy" />
+                                </div>
+                                <div class="case-study-content">
+                                    <span class="project-tag-badge">Modular Backend · .NET 10 + React</span>
+                                    <h3 class="project-title">SoundWave — Music Streaming App</h3>
+                                    <p class="project-summary">
+                                        A Spotify-style music streaming app built with .NET 10, React, SQL Server, Redis, RabbitMQ, and S3 cloud storage. Handles multi-track uploads and background audio processing smoothly.
+                                    </p>
+                                    <ul class="project-highlights">
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i> <span><strong class="tabular-num">337 Automated Tests</strong> passing across 6 test suites (100% pass rate).</span></li>
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i> <span>Direct S3 cloud file uploads with reliable background processing via RabbitMQ.</span></li>
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i> <span>React + Vite web client with playlist management and batch track uploading.</span></li>
+                                    </ul>
+                                    <div class="project-actions">
+                                        <a href="https://github.com/ahmads1990/SoundWave" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                            <i class="bi bi-github" aria-hidden="true"></i>
+                                            <span>GitHub Repository</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 4: Amlak -->
+                        <div class="carousel-slide" aria-hidden="true" inert>
+                            <div class="case-study-card">
+                                <div class="case-study-media">
+                                    <img src="Assets/Projects/amlak-preview.webp" alt="Amlak Property Management Platform" width="1280" height="800" loading="lazy" />
+                                </div>
+                                <div class="case-study-content">
+                                    <span class="project-tag-badge">Fullstack App · .NET + React · EN / AR</span>
+                                    <h3 class="project-title">Amlak (أملاك) — Property Management Platform</h3>
+                                    <p class="project-summary">
+                                        A modern real estate management platform built for the MENA market. Helps property owners and managers track units, leases, rent collection, and maintenance requests in one place.
+                                    </p>
+                                    <ul class="project-highlights">
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i> <span>Full English &amp; Arabic interface with multi-currency support and clean dashboards.</span></li>
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i> <span>Track property listings, rental applications, occupancy rates, and rent rolls.</span></li>
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i> <span>Built with a clean .NET Web API backend and React + TypeScript frontend.</span></li>
+                                    </ul>
+                                    <div class="project-actions">
+                                        <a href="https://github.com/ahmads1990/AmlakReact" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                            <i class="bi bi-github" aria-hidden="true"></i>
+                                            <span>Frontend Repo</span>
+                                        </a>
+                                        <a href="https://github.com/ahmads1990/AmlakWebAPI" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                            <i class="bi bi-github" aria-hidden="true"></i>
+                                            <span>API Repo</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Carousel Navigation Indicators -->
+                <div class="carousel-indicators" id="carouselIndicators" role="group" aria-label="Project slides">
+                    <button type="button" class="indicator-dot active" data-index="0" aria-label="Show project 1 of 4: Oyatsu" aria-pressed="true"></button>
+                    <button type="button" class="indicator-dot" data-index="1" aria-label="Show project 2 of 4: ExamSys" aria-pressed="false"></button>
+                    <button type="button" class="indicator-dot" data-index="2" aria-label="Show project 3 of 4: SoundWave" aria-pressed="false"></button>
+                    <button type="button" class="indicator-dot" data-index="3" aria-label="Show project 4 of 4: Amlak" aria-pressed="false"></button>
+                </div>
+                <p class="sr-only" id="carouselStatus" aria-live="polite">Showing project 1 of 4: Oyatsu</p>
+            </div>
+        </section>
+
+        <!-- Technical Competence / Stack Section -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <h2 class="section-title">Technical Competence & Stack</h2>
+                        <p class="section-subtitle">
+                            Hands-on proficiency across backend architecture, modern web clients, and cloud data infrastructure.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Backend Card -->
+                    <div class="skill-category-card">
+                        <div class="skill-icon-header">
+                            <i class="bi bi-cpu" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="skill-cat-title">Backend Engineering</h3>
+                        <p class="skill-cat-desc">
+                            Clean Architecture, Vertical Slice, and Modular Monoliths engineered for high throughput and maintainability.
+                        </p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">.NET 10 / 8</span>
+                            <span class="tech-tag">C#</span>
+                            <span class="tech-tag">ASP.NET Core Web API</span>
+                            <span class="tech-tag">CQRS & MediatR</span>
+                            <span class="tech-tag">MassTransit</span>
+                            <span class="tech-tag">RabbitMQ</span>
+                            <span class="tech-tag">Hangfire</span>
+                            <span class="tech-tag">FluentValidation</span>
                         </div>
                     </div>
-                    <div class="card">
-                        <div class="icon">
-                            <img src="Assets/Services/api.png" alt="" />
+
+                    <!-- Frontend Card -->
+                    <div class="skill-category-card">
+                        <div class="skill-icon-header">
+                            <i class="bi bi-window-sidebar" aria-hidden="true"></i>
                         </div>
-                        <div class="info">
-                            <h3>Build Api</h3>
-                            <p></p>
+                        <h3 class="skill-cat-title">Frontend Engineering</h3>
+                        <p class="skill-cat-desc">
+                            Fast, responsive user interfaces built with modern React, clean TypeScript, and accessible design systems.
+                        </p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React 18</span>
+                            <span class="tech-tag">TypeScript / ES6+</span>
+                            <span class="tech-tag">Vite</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">Accessible UI</span>
                         </div>
                     </div>
-                    <div class="card">
-                        <div class="icon">
-                            <img src="Assets/Services/landing-page.png" alt="" />
+
+                    <!-- Data Card -->
+                    <div class="skill-category-card">
+                        <div class="skill-icon-header">
+                            <i class="bi bi-database" aria-hidden="true"></i>
                         </div>
-                        <div class="info">
-                            <h3>Create Website Api</h3>
-                            <p></p>
+                        <h3 class="skill-cat-title">Data & Cloud Storage</h3>
+                        <p class="skill-cat-desc">
+                            Normalized schemas, query optimization, caching layers, and S3-compatible cloud object storage.
+                        </p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Microsoft SQL Server</span>
+                            <span class="tech-tag">Entity Framework Core</span>
+                            <span class="tech-tag">Redis Caching</span>
+                            <span class="tech-tag">S3 Object Storage (RustFS)</span>
+                            <span class="tech-tag">Docker Compose</span>
                         </div>
                     </div>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <!-- projects -->
-            <section class="projects" id="projects">
-                <h2 class="title">Projects</h2>
-                <div class="content">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="/Assets/Projects/ecommerce.jpeg" alt="E-commerce project thumbnail" />
+        <!-- Services Section -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <h2 class="section-title">Services & Solutions</h2>
+                        <p class="section-subtitle">
+                            Deliverable-focused software engineering services for business founders, agencies, and tech teams.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-card-icon">
+                            <i class="bi bi-layers" aria-hidden="true"></i>
                         </div>
-                        <div class="project-info">
-                            <!-- <p class="project-category"></p> -->
-                            <strong class="project-title"> Asp.net MVC E-commerce </strong>
-                            <!-- <div class="project-desc">
-                            <i class="bi bi-caret-right-fill"></i>
-                            <span class="project-desc-text"></span>
-                        </div> -->
-                            <div class="project-links">
-                                <a href="https://github.com/ahmads1990/E-CommerceWebApp" class="hero-button git-link">
-                                    Visit Docs <i class="bi bi-github"></i>
-                                </a>
-                                <a href="https://ecommercemvc.runasp.net/" class="hero-button live-link">
-                                    Visit Live <i class="bi bi-arrow-right"></i>
-                                </a>
+                        <h3 class="service-card-title">Fullstack Web Applications</h3>
+                        <p class="service-card-desc">
+                            Building production-ready web applications from backend data architecture to clean React user interfaces.
+                        </p>
+                        <ul class="service-checklist">
+                            <li><i class="bi bi-check2" aria-hidden="true"></i> ASP.NET Core API + React frontend</li>
+                            <li><i class="bi bi-check2" aria-hidden="true"></i> Role-based authentication & permissions</li>
+                            <li><i class="bi bi-check2" aria-hidden="true"></i> Automated unit and integration test coverage</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-icon">
+                            <i class="bi bi-hdd-network" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="service-card-title">APIs & Event Pipelines</h3>
+                        <p class="service-card-desc">
+                            Scalable REST APIs, message queues, and background media processing workers.
+                        </p>
+                        <ul class="service-checklist">
+                            <li><i class="bi bi-check2" aria-hidden="true"></i> Message broker integration (RabbitMQ)</li>
+                            <li><i class="bi bi-check2" aria-hidden="true"></i> Idempotent webhook & event handlers</li>
+                            <li><i class="bi bi-check2" aria-hidden="true"></i> S3-compatible object storage pipelines</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-icon">
+                            <i class="bi bi-speedometer2" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="service-card-title">Upgrades & DB Optimization</h3>
+                        <p class="service-card-desc">
+                            Upgrading legacy codebases to modern .NET versions, refactoring monolithic code, and tuning SQL Server queries.
+                        </p>
+                        <ul class="service-checklist">
+                            <li><i class="bi bi-check2" aria-hidden="true"></i> Migration to .NET 8 / 10</li>
+                            <li><i class="bi bi-check2" aria-hidden="true"></i> EF Core query profiling & index tuning</li>
+                            <li><i class="bi bi-check2" aria-hidden="true"></i> Redis caching to reduce database load</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div>
+                        <h2 class="section-title">Let’s Connect</h2>
+                        <p class="section-subtitle">
+                            Have a project in mind, need a backend pipeline built, or looking for an engineer to join your project? Send a message and I'll get back to you promptly.
+                        </p>
+                        <div class="contact-info-list">
+                            <div class="contact-item">
+                                <div class="contact-icon-box">
+                                    <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                                </div>
+                                <div>
+                                    <div class="contact-label">Location</div>
+                                    <div class="contact-val">Giza, Egypt (UTC+2) · Remote Worldwide</div>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon-box">
+                                    <i class="bi bi-envelope" aria-hidden="true"></i>
+                                </div>
+                                <div>
+                                    <div class="contact-label">Email</div>
+                                    <a href="mailto:contact@ahmadkhaled.online" class="contact-val">contact@ahmadkhaled.online</a>
+                                </div>
                             </div>
                         </div>
                     </div>
 
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="/Assets/Projects/MusicApi.jpg" alt="E-commerce project thumbnail" />
-                        </div>
-                        <div class="project-info">
-                            <!-- <p class="project-category"></p> -->
-                            <strong class="project-title"> Asp.net Music Streaming Api </strong>
-                            <!-- <div class="project-desc">
-                            <i class="bi bi-caret-right-fill"></i>
-                            <span class="project-desc-text"></span>
-                        </div> -->
-                            <div class="project-links">
-                                <a href="https://github.com/ahmads1990/MusicApi" class="hero-button git-link">
-                                    Visit Docs <i class="bi bi-github"></i>
-                                </a>
+                    <!-- Direct Contact Form -->
+                    <div>
+                        <form
+                            class="contact-form"
+                            id="contactForm"
+                            action="https://formsubmit.io/send/b43e1836-15f9-4bde-ad2c-ecc2f175a2b5"
+                            method="POST"
+                        >
+                            <input name="_redirect" type="hidden" value="https://ahmadkhaled.online" />
+                            <div class="form-group">
+                                <label for="formName" class="form-label">Name</label>
+                                <input type="text" name="name" id="formName" class="form-control" placeholder="Your name" autocomplete="name" required />
                             </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="/Assets/Projects/DojoBlog.png" alt="DojoBlog project thumbnail" />
-                        </div>
-                        <div class="project-info">
-                            <!-- <p class="project-category"></p> -->
-                            <strong class="project-title"> Fullstack Dojo Blog </strong>
-                            <!-- <div class="project-desc">
-                            <i class="bi bi-caret-right-fill"></i>
-                            <span class="project-desc-text"></span>
-                        </div> -->
-                            <div class="project-links">
-                                <a href="https://github.com/ahmads1990/DojoBlog" class="hero-button git-link">
-                                    Visit Docs <i class="bi bi-github"></i>
-                                </a>
-                                <a href="https://dojoblog.ahmadkhaled.me/" class="hero-button live-link">
-                                    Visit Live <i class="bi bi-arrow-right"></i>
-                                </a>
+                            <div class="form-group">
+                                <label for="formEmail" class="form-label">Email Address</label>
+                                <input type="email" name="email" id="formEmail" class="form-control" placeholder="your@email.com" autocomplete="email" required />
                             </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="/Assets/Projects/Hangman.png" alt="Hangman project thumbnail" />
-                        </div>
-                        <div class="project-info">
-                            <!-- <p class="project-category"></p> -->
-                            <strong class="project-title"> Hangman game </strong>
-                            <!-- <div class="project-desc">
-                            <i class="bi bi-caret-right-fill"></i>
-                            <span class="project-desc-text"></span>
-                        </div> -->
-                            <div class="project-links">
-                                <a href="https://github.com/ahmads1990/ReactHangmanGame" class="hero-button git-link">
-                                    Visit Docs <i class="bi bi-github"></i>
-                                </a>
-                                <a href="https://hangman.ahmadkhaled.me/" class="hero-button live-link">
-                                    Visit Live <i class="bi bi-arrow-right"></i>
-                                </a>
+                            <div class="form-group">
+                                <label for="formMessage" class="form-label">Message</label>
+                                <textarea name="message" id="formMessage" class="form-control" placeholder="Tell me about your project, timeline, or requirements..." required></textarea>
                             </div>
-                        </div>
+                            <input name="_formsubmit_id" type="text" class="honeypot-field" tabindex="-1" aria-hidden="true" autocomplete="off" />
+                            <button type="submit" class="btn btn-primary btn-full" id="contactSubmitBtn">
+                                <span>Send Message</span>
+                                <i class="bi bi-send" aria-hidden="true"></i>
+                            </button>
+                        </form>
                     </div>
                 </div>
-            </section>
+            </div>
+        </section>
+    </main>
 
-            <!-- contact section -->
-            <section class="hero" id="contact">
-                <div class="hero-child contact-info">
-                    <h2 class="title">Get in Touch</h2>
-                    <form
-                        name="form1"
-                        class="contact-form"
-                        action="https://formsubmit.io/send/b43e1836-15f9-4bde-ad2c-ecc2f175a2b5"
-                        method="POST"
-                    >
-                        <input name="_redirect" type="hidden" id="name" value="https://ahmadkhaled.me" />
-                        <input type="text" name="name" id="name" placeholder="First name" required /><br />
-                        <input type="email" name="email" id="email" placeholder="Email" required /><br />
-                        <input
-                            type="text"
-                            name="phoneNumber"
-                            id="phoneNumber"
-                            placeholder="Phone number"
-                            required
-                        /><br />
-                        <input type="text" name="message" id="message" placeholder="Your message" required /><br />
-                        <input name="_formsubmit_id" type="text" style="display: none" />
-                        <input class="hero-button" value="Submit" type="submit" />
-                    </form>
-                </div>
-                <div class="hero-child hero-banner">
-                    <img class="hero-banner" src="Assets/Banners/Sent Message-bro (3).svg" alt="" />
-                </div>
-            </section>
-
-            <footer class="footer">
-                <div class="footer-links">
-                    <a href="#skills">Skills</a>
-                    <a href="#services">Services</a>
-                    <div class="footer-logo">A<span>K</span></div>
-                    <a href="#projects">Projects</a>
-                    <a href="#contact">Contact</a>
-                </div>
-                <div class="footer-media">
-                    <h3>Follow</h3>
-                    <div class="social-icons">
-                        <a href="https://github.com/ahmads1990"
-                            ><img src="Assets/Social Links/github-original.svg" alt="github"
-                        /></a>
-                        <a href="https://www.linkedin.com/in/ahmad-khaled-9ab32114a/">
-                            <img src="Assets/Social Links/linkedin-original.svg" alt="linkedin"
-                        /></a>
-                        <a href="https://leetcode.com/ahmadKhaled20/">
-                            <img src="Assets/Social Links/leet.png" alt="leetCode" />
-                        </a>
-                    </div>
-                </div>
-                <p class="footer-rights">CopyRights Ahmad Khaled</p>
-            </footer>
-            <script>
-                const navToggle = document.getElementById("navToggle");
-                const navLinks = document.getElementById("navLinks");
-
-                navToggle.addEventListener("click", () => {
-                    navLinks.classList.toggle("active");
-                });
-            </script>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p class="footer-copy">
+                &copy; <span class="tabular-num">2026</span> Ahmad Khaled. Deployed on <a href="https://ahmadkhaled.online" class="footer-link">ahmadkhaled.online</a>.
+            </p>
+            <div class="footer-nav">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Stack</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </div>
         </div>
-    </body>
+    </footer>
+
+    <!-- Theme, Navigation, Carousel & Form Script -->
+    <script>
+        // Theme Toggle Persistence
+        const html = document.documentElement;
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+
+        const savedTheme = html.getAttribute('data-theme') || localStorage.getItem('ak_theme') || 'dark';
+        setTheme(savedTheme);
+
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = html.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            setTheme(newTheme);
+        });
+
+        function setTheme(theme) {
+            html.setAttribute('data-theme', theme);
+            localStorage.setItem('ak_theme', theme);
+            const isLight = theme === 'light';
+            themeIcon.className = isLight ? 'bi bi-moon-stars' : 'bi bi-sun';
+            themeToggle.setAttribute('aria-pressed', String(isLight));
+            themeToggle.setAttribute('aria-label', isLight ? 'Switch to dark theme' : 'Switch to light theme');
+        }
+
+        // Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+
+        function setMobileMenu(open) {
+            navMenu.classList.toggle('active', open);
+            mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        }
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isOpen = navMenu.classList.contains('active');
+            setMobileMenu(!isOpen);
+        });
+
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => setMobileMenu(false));
+        });
+
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+                setMobileMenu(false);
+                mobileMenuBtn.focus();
+            }
+        });
+
+        document.addEventListener('click', e => {
+            if (
+                navMenu.classList.contains('active') &&
+                !navMenu.contains(e.target) &&
+                !mobileMenuBtn.contains(e.target)
+            ) {
+                setMobileMenu(false);
+            }
+        });
+
+        // Carousel Logic
+        const track = document.getElementById('carouselTrack');
+        const slides = document.querySelectorAll('.carousel-slide');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const dots = document.querySelectorAll('.indicator-dot');
+        const carouselStatus = document.getElementById('carouselStatus');
+        const projectsSection = document.getElementById('projects');
+        const slideTitles = ['Oyatsu', 'ExamSys', 'SoundWave', 'Amlak'];
+        let currentIndex = 0;
+
+        function updateCarousel(index) {
+            if (index < 0) index = slides.length - 1;
+            if (index >= slides.length) index = 0;
+            currentIndex = index;
+            track.style.transform = `translateX(-${currentIndex * 100}%)`;
+
+            slides.forEach((slide, i) => {
+                const isActive = i === currentIndex;
+                slide.setAttribute('aria-hidden', String(!isActive));
+                slide.inert = !isActive;
+            });
+
+            dots.forEach((dot, i) => {
+                const isActive = i === currentIndex;
+                dot.classList.toggle('active', isActive);
+                dot.setAttribute('aria-pressed', String(isActive));
+            });
+
+            if (carouselStatus) {
+                carouselStatus.textContent = `Showing project ${currentIndex + 1} of ${slides.length}: ${slideTitles[currentIndex] || ''}`;
+            }
+        }
+
+        prevBtn.addEventListener('click', () => updateCarousel(currentIndex - 1));
+        nextBtn.addEventListener('click', () => updateCarousel(currentIndex + 1));
+
+        dots.forEach(dot => {
+            dot.addEventListener('click', () => {
+                const idx = parseInt(dot.getAttribute('data-index'), 10);
+                updateCarousel(idx);
+            });
+        });
+
+        projectsSection.addEventListener('keydown', e => {
+            if (e.key === 'ArrowLeft') {
+                updateCarousel(currentIndex - 1);
+            } else if (e.key === 'ArrowRight') {
+                updateCarousel(currentIndex + 1);
+            }
+        });
+
+        // Touch swipe support for mobile (horizontal-dominant gestures only)
+        let touchStartX = null;
+        let touchStartY = null;
+        track.addEventListener('touchstart', e => {
+            touchStartX = e.changedTouches[0].clientX;
+            touchStartY = e.changedTouches[0].clientY;
+        }, { passive: true });
+        track.addEventListener('touchend', e => {
+            if (touchStartX === null) return;
+            const dx = touchStartX - e.changedTouches[0].clientX;
+            const dy = touchStartY - e.changedTouches[0].clientY;
+            touchStartX = null;
+            touchStartY = null;
+            if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+                updateCarousel(dx > 0 ? currentIndex + 1 : currentIndex - 1);
+            }
+        }, { passive: true });
+        track.addEventListener('touchcancel', () => {
+            touchStartX = null;
+            touchStartY = null;
+        }, { passive: true });
+
+        // Contact Form Submit State
+        const contactForm = document.getElementById('contactForm');
+        const contactSubmitBtn = document.getElementById('contactSubmitBtn');
+        if (contactForm && contactSubmitBtn) {
+            contactForm.addEventListener('submit', () => {
+                contactSubmitBtn.disabled = true;
+                contactSubmitBtn.innerHTML = '<span>Sending...</span><i class="bi bi-hourglass-split" aria-hidden="true"></i>';
+            });
+        }
+    </script>
+</body>
 </html>
