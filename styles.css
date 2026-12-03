@@ -322,7 +322,7 @@ img {
    Hero Section (Human, Focused, Resized)
    -------------------------------------------------------------------------- */
 .hero-section {
-    padding: 56px 0 48px;
+    padding: 48px 0 36px;
 }
 
 .hero-grid {
@@ -465,6 +465,19 @@ img {
 /* --------------------------------------------------------------------------
    Carousel Projects Showcase
    -------------------------------------------------------------------------- */
+#projects {
+    scroll-margin-top: 68px;
+    padding: 20px 0 24px;
+}
+
+#projects .section-head {
+    margin-bottom: 14px;
+}
+
+#projects .section-title {
+    margin-bottom: 4px;
+}
+
 .carousel-controls {
     display: flex;
     align-items: center;
@@ -519,13 +532,13 @@ img {
 .case-study-card {
     width: 100%;
     display: grid;
-    grid-template-columns: 1.1fr 0.9fr;
-    gap: 40px;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 28px;
     align-items: center;
     background-color: var(--bg-surface);
     border: 1px solid var(--border-subtle);
     border-radius: var(--radius-lg);
-    padding: 36px;
+    padding: 24px 28px;
     box-shadow: var(--card-shadow);
 }
 
@@ -564,34 +577,34 @@ img {
     border: 1px solid var(--border-accent);
     padding: 4px 10px;
     border-radius: var(--radius-full);
-    margin-bottom: 12px;
+    margin-bottom: 8px;
     text-transform: uppercase;
     letter-spacing: 0.05em;
 }
 
 .project-title {
-    font-size: 1.625rem;
+    font-size: 1.5rem;
     font-weight: 700;
     color: var(--text-primary);
-    margin-bottom: 12px;
+    margin-bottom: 8px;
     letter-spacing: -0.02em;
     text-wrap: balance;
 }
 
 .project-summary {
-    font-size: 0.98rem;
+    font-size: 0.95rem;
     color: var(--text-muted);
-    line-height: 1.65;
-    margin-bottom: 20px;
+    line-height: 1.55;
+    margin-bottom: 14px;
     text-wrap: pretty;
 }
 
 .project-highlights {
     list-style: none;
-    margin-bottom: 24px;
+    margin-bottom: 16px;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
 }
 
 .project-highlights li {
@@ -610,9 +623,16 @@ img {
 
 .project-actions {
     display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
+    flex-wrap: nowrap;
+    gap: 8px;
     margin-top: auto;
+}
+
+.project-actions .btn {
+    padding: 9px 13px;
+    font-size: 0.875rem;
+    gap: 6px;
+    white-space: nowrap;
 }
 
 .tabular-num {
@@ -624,7 +644,7 @@ img {
     justify-content: center;
     align-items: center;
     gap: 8px;
-    margin-top: 24px;
+    margin-top: 10px;
 }
 
 .indicator-dot {
@@ -981,6 +1001,10 @@ textarea.form-control {
         grid-template-columns: 1fr;
         gap: 24px;
         padding: 24px;
+    }
+
+    .project-actions {
+        flex-wrap: wrap;
     }
 
     .contact-grid {
